@@ -97,4 +97,4 @@ FlaskProjem/
 Bu proje eğitim ve portföy amaçlı geliştirilmiştir. Kaynak göstererek kullanabilirsiniz.
 
 ---
-*Geliştirici: [Beytullah/beytookha]*
+*Geliştirici:ÖmerFarukÖzbakır*
